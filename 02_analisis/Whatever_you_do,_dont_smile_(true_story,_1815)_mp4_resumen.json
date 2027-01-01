@@ -1,0 +1,193 @@
+{
+  "video": "Whatever you do, don't smile  (true story, 1815).mp4",
+  "id": "Whatever_you_do,_dont_smile_(true_story,_1815)_mp4",
+  "duracion_s": 60.43,
+  "resolucion": "576x1024",
+  "aspecto": "576:1024",
+  "fps": 30.0,
+  "fps_texto": "30.00 fps (30/1)",
+  "tiene_audio": true,
+  "paso_hoja_s": 1.01,
+  "frames_planos": 36,
+  "umbral_cortes": 0.25,
+  "cortes_reintento": null,
+  "cortes_count": 35,
+  "cortes_por_min": 34.7,
+  "plano_medio_s": 1.68,
+  "plano_min_s": 0.43,
+  "plano_mediana_s": 1.77,
+  "plano_max_s": 3.27,
+  "cortes_segundos": [
+    2.07,
+    2.67,
+    4.43,
+    6.2,
+    6.87,
+    7.97,
+    9.73,
+    11.5,
+    14.77,
+    15.47,
+    15.9,
+    17.23,
+    17.9,
+    20.77,
+    22.97,
+    25.17,
+    26.5,
+    28.7,
+    30.9,
+    33.1,
+    34.43,
+    35.77,
+    37.5,
+    39.73,
+    41.93,
+    44.13,
+    44.57,
+    45.0,
+    45.47,
+    47.67,
+    49.43,
+    51.63,
+    53.83,
+    56.03,
+    57.8
+  ],
+  "paleta": {
+    "tono_general": "oscuro",
+    "brillo_medio_0_255": 67.7,
+    "saturacion_media_pct": 42.6,
+    "pixeles_oscuros_pct": 40.4,
+    "pixeles_muy_claros_pct": 1.2,
+    "dominantes": [
+      {
+        "hex": "#1E1719",
+        "porcentaje": 35.0
+      },
+      {
+        "hex": "#4F3228",
+        "porcentaje": 22.0
+      },
+      {
+        "hex": "#846255",
+        "porcentaje": 15.9
+      },
+      {
+        "hex": "#414960",
+        "porcentaje": 15.1
+      },
+      {
+        "hex": "#CF8F69",
+        "porcentaje": 7.9
+      },
+      {
+        "hex": "#BDB7B6",
+        "porcentaje": 4.2
+      }
+    ],
+    "acentos_saturados": [
+      {
+        "hex": "#573728",
+        "porcentaje": 0.82,
+        "sat_pct": 53.8,
+        "tono_deg": 19
+      },
+      {
+        "hex": "#283657",
+        "porcentaje": 0.82,
+        "sat_pct": 54.4,
+        "tono_deg": 222
+      },
+      {
+        "hex": "#875848",
+        "porcentaje": 0.34,
+        "sat_pct": 46.7,
+        "tono_deg": 15
+      },
+      {
+        "hex": "#465987",
+        "porcentaje": 0.32,
+        "sat_pct": 47.7,
+        "tono_deg": 223
+      }
+    ]
+  },
+  "audio": {
+    "db_medio": -13.6,
+    "db_pico": -0.7,
+    "rango_dinamico_db": 12.9,
+    "umbral_silencio_db": -28.6,
+    "cantidad_pausas": 0,
+    "silencio_total_s": 0,
+    "silencio_pct": 0.0,
+    "pausas_principales": [],
+    "umbral_caida_db": -19.6,
+    "caidas_energia": [
+      {
+        "inicio": 53.5,
+        "fin": 54.5,
+        "duracion": 1.0
+      },
+      {
+        "inicio": 14.5,
+        "fin": 15.25,
+        "duracion": 0.75
+      },
+      {
+        "inicio": 2.0,
+        "fin": 2.5,
+        "duracion": 0.5
+      },
+      {
+        "inicio": 38.25,
+        "fin": 38.75,
+        "duracion": 0.5
+      },
+      {
+        "inicio": 39.5,
+        "fin": 40.0,
+        "duracion": 0.5
+      },
+      {
+        "inicio": 43.5,
+        "fin": 44.0,
+        "duracion": 0.5
+      },
+      {
+        "inicio": 60.0,
+        "fin": 60.5,
+        "duracion": 0.5
+      }
+    ],
+    "picos_bruscos": [
+      {
+        "tiempo": 15.5,
+        "db": -7.7,
+        "salto_db": 11.2
+      }
+    ]
+  },
+  "subtitulos": {
+    "archivo": "Whatever_you_do,_dont_smile_(true_story,_1815)_mp4.srt",
+    "bloques": 3,
+    "total_palabras": 15,
+    "duracion_habla_s": 13.06,
+    "wps_global": 0.25,
+    "wps_span": 0.24,
+    "wps_habla_activa": 1.15,
+    "palabras_por_bloque": 5.0,
+    "pausas_mayores_0_6s": [
+      {
+        "inicio": 4.0,
+        "fin": 30.0,
+        "duracion": 26.0
+      },
+      {
+        "inicio": 37.0,
+        "fin": 60.0,
+        "duracion": 23.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+Video: Fake police. Part 3.mp4
+ID salida: Fake_police._Part_3_mp4
+Duracion: 189.41 s
+Resolucion: 576x1024
+FPS: 30.00 fps (30/1)
+Audio: Si
+Un cuadro cada 3.16 s (izq. a der., arriba a abajo)
+
+--- Cortes y ritmo ---
+Umbral de escena usado: 0.25
+Cortes detectados (aprox.): 81 (25.7 cortes/min)
+Plano medio: 2.31 s | min: 0.60 s | mediana: 1.83 s | max: 9.57 s
+Segundos de corte: [2.97, 4.47, 7.53, 11.4, 12.17, 13.2, 15.77, 17.0, 21.13, 22.8, 24.57, 26.3, 29.63, 31.03, 32.57, 34.27, 35.33, 37.23, 37.93, 39.67, 44.2, 46.0, 47.23, 49.63, 50.83, 52.8, 53.83, 63.4, 65.47, 70.33, 74.0, 75.13, 75.9, 79.2, 82.37, 84.27, 85.4, 87.57, 92.43, 93.83, 95.23, 99.83, 101.87, 103.47, 107.03, 107.87, 114.33, 115.67, 118.93, 120.5, 124.07, 125.8, 127.67, 129.5, 130.83, 133.5, 135.57, 136.8, 138.47, 139.63, 140.3, 140.9, 142.2, 143.73, 145.77, 148.6, 151.03, 152.87, 154.6, 156.03, 157.97, 159.17, 161.0, 165.7, 167.47, 169.77, 173.23, 177.47, 179.0, 181.03, 183.67]
+Cuadros extraidos en _planos: 56
+
+--- Paleta de colores (HEX) ---
+Tono general: oscuro | brillo medio: 57.8/255 | saturacion media: 44.1% | oscuros: 51.9% | muy claros: 1.3%
+Dominantes: #0F1219 (35.7%), #26323B (34.3%), #54656E (9.5%), #704B37 (8.4%), #A48776 (7.9%), #D3C6B8 (4.2%)
+Acentos saturados: #1A3847 (1.77%, sat 63.1%), #573629 (0.47%, sat 52.4%), #356867 (0.31%, sat 49.1%), #864A35 (0.28%, sat 60.4%)
+
+--- Audio, silencios y picos ---
+Volumen medio: -21.9 dBFS | pico: -5.2 dBFS | rango dinamico: 16.7 dB
+Pausas/silencios (< -36.9 dBFS, >= 0.40s): 0 (0 s, 0.0% del video)
+Caidas de energia (<= -27.9 dBFS, >= 0.50s): 71.25-73.00s (1.75s), 152.00-153.50s (1.50s), 164.00-165.00s (1.00s), 33.75-34.50s (0.75s), 34.75-35.50s (0.75s), 43.25-44.00s (0.75s), 147.75-148.50s (0.75s), 150.25-151.00s (0.75s)
+Picos bruscos: 153.75s (-15.5 dBFS, +15.1 dB), 35.50s (-19.6 dBFS, +12.4 dB), 31.00s (-16.1 dBFS, +10.0 dB)
+
+--- Subtitulos y velocidad (SRT) ---
+Archivo: Fake_police._Part_3_mp4.srt
+Palabras: 363 en 24 bloques (15.1 palabras/bloque)
+WPS global: 1.92 | WPS span voz: 1.92 | WPS habla activa: 1.92

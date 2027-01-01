@@ -1,0 +1,31 @@
+Video: Whatever you do, don't smile  (true story, 1815).mp4
+ID salida: Whatever_you_do,_dont_smile_(true_story,_1815)_mp4
+Duracion: 60.43 s
+Resolucion: 576x1024
+FPS: 30.00 fps (30/1)
+Audio: Si
+Un cuadro cada 1.01 s (izq. a der., arriba a abajo)
+
+--- Cortes y ritmo ---
+Umbral de escena usado: 0.25
+Cortes detectados (aprox.): 35 (34.7 cortes/min)
+Plano medio: 1.68 s | min: 0.43 s | mediana: 1.77 s | max: 3.27 s
+Segundos de corte: [2.07, 2.67, 4.43, 6.2, 6.87, 7.97, 9.73, 11.5, 14.77, 15.47, 15.9, 17.23, 17.9, 20.77, 22.97, 25.17, 26.5, 28.7, 30.9, 33.1, 34.43, 35.77, 37.5, 39.73, 41.93, 44.13, 44.57, 45.0, 45.47, 47.67, 49.43, 51.63, 53.83, 56.03, 57.8]
+Cuadros extraidos en _planos: 36
+
+--- Paleta de colores (HEX) ---
+Tono general: oscuro | brillo medio: 67.7/255 | saturacion media: 42.6% | oscuros: 40.4% | muy claros: 1.2%
+Dominantes: #1E1719 (35.0%), #4F3228 (22.0%), #846255 (15.9%), #414960 (15.1%), #CF8F69 (7.9%), #BDB7B6 (4.2%)
+Acentos saturados: #573728 (0.82%, sat 53.8%), #283657 (0.82%, sat 54.4%), #875848 (0.34%, sat 46.7%), #465987 (0.32%, sat 47.7%)
+
+--- Audio, silencios y picos ---
+Volumen medio: -13.6 dBFS | pico: -0.7 dBFS | rango dinamico: 12.9 dB
+Pausas/silencios (< -28.6 dBFS, >= 0.40s): 0 (0 s, 0.0% del video)
+Caidas de energia (<= -19.6 dBFS, >= 0.50s): 53.50-54.50s (1.00s), 14.50-15.25s (0.75s), 2.00-2.50s (0.50s), 38.25-38.75s (0.50s), 39.50-40.00s (0.50s), 43.50-44.00s (0.50s), 60.00-60.50s (0.50s)
+Picos bruscos: 15.50s (-7.7 dBFS, +11.2 dB)
+
+--- Subtitulos y velocidad (SRT) ---
+Archivo: Whatever_you_do,_dont_smile_(true_story,_1815)_mp4.srt
+Palabras: 15 en 3 bloques (5.0 palabras/bloque)
+WPS global: 0.25 | WPS span voz: 0.24 | WPS habla activa: 1.15
+Pausas en guion (>= 0.6s): 4.00-30.00s (26.00s), 37.00-60.00s (23.00s)

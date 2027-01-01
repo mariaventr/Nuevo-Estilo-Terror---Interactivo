@@ -1,0 +1,31 @@
+Video: There's a paramedic at your door. You never called one.mp4
+ID salida: Theres_a_paramedic_at_your_door._You_never_called_one_mp4
+Duracion: 333.72 s
+Resolucion: 576x1024
+FPS: 30.00 fps (30/1)
+Audio: Si
+Un cuadro cada 5.56 s (izq. a der., arriba a abajo)
+
+--- Cortes y ritmo ---
+Umbral de escena usado: 0.25
+Cortes detectados (aprox.): 89 (16.0 cortes/min)
+Plano medio: 3.71 s | min: 0.90 s | mediana: 2.58 s | max: 23.83 s
+Segundos de corte: [1.3, 2.47, 4.3, 6.53, 8.7, 11.9, 13.27, 15.97, 19.03, 22.0, 23.63, 30.6, 31.97, 34.53, 35.83, 39.0, 43.37, 49.27, 50.7, 53.27, 56.67, 59.13, 60.03, 65.43, 68.1, 69.77, 73.17, 77.7, 84.63, 87.9, 90.3, 92.53, 94.03, 95.97, 98.83, 103.67, 105.27, 107.2, 113.03, 120.6, 122.27, 124.93, 132.5, 133.9, 138.8, 144.13, 145.23, 160.33, 162.03, 176.33, 181.3, 197.07, 198.63, 201.2, 207.2, 211.4, 216.07, 220.17, 223.3, 247.13, 257.33, 258.8, 263.23, 265.43, 271.27, 274.27, 275.53, 277.23, 280.37, 285.67, 287.27, 290.1, 291.23, 294.97, 300.33, 302.07, 304.07, 306.1, 307.53, 310.1, 311.97, 313.73, 315.2, 316.77, 318.8, 321.13, 325.87, 328.47, 331.6]
+Cuadros extraidos en _planos: 60
+
+--- Paleta de colores (HEX) ---
+Tono general: oscuro | brillo medio: 64.9/255 | saturacion media: 39.7% | oscuros: 43.8% | muy claros: 1.2%
+Dominantes: #1F1921 (43.5%), #4E3B39 (26.5%), #946D53 (11.4%), #5C5E70 (8.9%), #928BA6 (5.6%), #DFC091 (4.2%)
+Acentos saturados: #58372A (1.22%, sat 52.6%), #865847 (0.77%, sat 46.8%), #2A3756 (0.46%, sat 51.6%)
+
+--- Audio, silencios y picos ---
+Volumen medio: -17.8 dBFS | pico: -4.6 dBFS | rango dinamico: 13.1 dB
+Pausas/silencios (< -32.8 dBFS, >= 0.40s): 0 (0 s, 0.0% del video)
+Caidas de energia (<= -23.8 dBFS, >= 0.50s): 53.00-53.75s (0.75s), 98.25-99.00s (0.75s), 200.50-201.25s (0.75s), 46.50-47.00s (0.50s), 56.25-56.75s (0.50s), 72.75-73.25s (0.50s), 99.50-100.00s (0.50s), 116.50-117.00s (0.50s)
+Picos bruscos: ninguno >= +10 dB
+
+--- Subtitulos y velocidad (SRT) ---
+Archivo: Theres_a_paramedic_at_your_door._You_never_called_one_mp4.srt
+Palabras: 741 en 92 bloques (8.1 palabras/bloque)
+WPS global: 2.22 | WPS span voz: 2.22 | WPS habla activa: 2.25
+Pausas en guion (>= 0.6s): 226.40-230.40s (4.00s)
